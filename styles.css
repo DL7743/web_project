@@ -80,3 +80,41 @@ body{
     background-color:#FEC94E;
     color:#1D1230;
 }
+
+.cards{
+   display: flex; 
+   gap: 20px;
+   flex-wrap: wrap;
+}
+
+.card{
+    flex: 1;
+    min-width: 240px;
+    background-color: white;
+    border: 2px solid #DDD5EE;
+    border-radius: 14px; 
+    padding: 24px;
+}
+
+.commands-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.commands-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #DDD5EE;
+}
+
+.commands-list li:last-child {
+  border-bottom: none;
+}
+
+.footer {
+  background-color: #1E1B2E;
+  color: #E2DFF0;
+  text-align: center;
+  padding: 24px 16px;
+  margin-top: 40px;
+}

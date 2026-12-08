@@ -63,8 +63,8 @@ body{
 
 .hero .subtitle{
     max-width: 600px;
-    margin:12px auto
-
+    margin:16px auto;
+    font-size: 24px;
 }
 
 .btn{

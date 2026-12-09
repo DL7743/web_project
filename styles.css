@@ -6,7 +6,7 @@
 
 body{
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #579dc5;
+    background-color: #74a4c0;
     color:rgb(54, 41, 135) ;
     line-height: 1.4;
     }
@@ -23,6 +23,10 @@ body{
     padding:72px 0;
     align-items: center;
     }
+
+.hero img{
+    display: flex;
+}
 
 .badge{
     color:#FEC94E;
@@ -47,11 +51,6 @@ body{
     text-align: right; 
     }
 
-.container h3{
-    margin:10px auto;
-    color:#4b2870;
-    }
-
 .container p{
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
@@ -68,11 +67,13 @@ body{
 }
 
 .btn{
-   display: inline;
+   display: inline-block;
+   color:#FEC94E;
    background-color:#6831C9;
    text-decoration: none;
    padding: 10px 24px;
-   border-radius: 12px;
+   border-radius: 10px;
+   font-weight: bold;
 
 }
 
@@ -81,30 +82,48 @@ body{
     color:#1D1230;
 }
 
+.section{
+    padding: 48px 0;
+}
+
+.section h2{
+    margin-bottom: 24px;
+   font-size: 28px;
+   color: #25173D; 
+}
+
 .cards{
    display: flex; 
    gap: 20px;
    flex-wrap: wrap;
 }
-
 .card{
     flex: 1;
     min-width: 240px;
-    background-color: white;
+    background-color: rgb(202, 193, 193);
     border: 2px solid #DDD5EE;
     border-radius: 14px; 
     padding: 24px;
 }
 
+.card h3{
+    color: #1d0f36;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
 .commands-list {
   list-style: none;
+  background-color: rgb(202, 193, 193);
+  border: 2px solid #DDD5EE;
+  border-radius: 14px;
   padding-left: 0;
   margin: 0;
 }
 
 .commands-list li {
   padding: 10px 0;
-  border-bottom: 1px solid #DDD5EE;
+  border-bottom: 2px solid #DDD5EE;
 }
 
 .commands-list li:last-child {
@@ -112,9 +131,10 @@ body{
 }
 
 .footer {
-  background-color: #1E1B2E;
+  background-color: #25173D;
   color: #E2DFF0;
   text-align: center;
-  padding: 24px 16px;
+  padding: 24px 0px;
   margin-top: 40px;
+  font-size: 20px;
 }

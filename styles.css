@@ -58,6 +58,7 @@ body{
 
 .container h2{
     margin: 10px auto;
+    color:#1d0f36
 }
 
 
@@ -85,7 +86,7 @@ body{
 .section h2{
     margin-bottom: 24px;
    font-size: 28px;
-   color: #25173D; 
+   color: #1d0f36; 
 }
 
 .cards{
@@ -153,4 +154,80 @@ body{
     margin: 0;            
     font-size: 16px;
     line-height: 1.5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: rgb(202, 193, 193);
+    border-bottom: 1px solid #e5e7eb;
+    padding: 15px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 50;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111827;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color:#111827;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #FEC94E;
+}
+
+.dialog-section {
+    padding: 60px 0;
+}
+
+.chat-box {
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+.message {
+    width: 75%;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    background-color: rgb(202, 193, 193);
+    border-radius: 14px;
+}
+
+.message-author {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #25173D;
+}
+
+.user-message {
+    border-left: 4px solid rgb(202, 193, 193);
+    border: 2px solid #DDD5EE;
+}
+
+.bot-message {
+    margin-left: auto; 
+    background-color: rgb(202, 193, 193);
+    border: 2px solid #DDD5EE;
 }

@@ -14,8 +14,8 @@
         <a href="" class="logo">BotHelper</a>
         <div class="nav-links">
             <a href="#features">Возможности</a>
-            <a href="#dialog-example">Пример диалога</a>
-            <a href="#start">Начать</a>
+            <a href="#demo">Пример диалога</a>
+            <a href="#commands">Начать</a>
         </div>
     </div>
 </nav>
@@ -36,8 +36,10 @@
                 и строит рейтинг лучших проектов
             </p>
         </div>
+            <div class="header-buttons"></div>
             <a href="https://web.telegram.org/k/#@startups_shark_bot" target = "_blank" class = "btn"> Открыть телеграм-бот</a>
-
+            <a href="#demo" class="btn btn-outline">Посмотреть пример</a>
+        </div>
         </div>
     </header>
 
@@ -82,24 +84,24 @@
         <section id="features" class="features-section">
 
         </section>
-        <section id="dialog-example" class="dialog-section">
-    <div class="container">
-        <h2>Пример диалога</h2>
-        
-        <div class="chat-box">
-            <div class="message user-message">
-                <div class="message-author">Студент</div>
-                <div class="message-text">Привет! Объясни простыми словами, как заинтересовать инвестора?</div>
-            </div>
-
-            <div class="message bot-message">
-                <div class="message-author">AI-Бот</div>
-                <div class="message-text">Привет! Представь, что у тебя есть хорошая идея. И тебе нужно показать ценность твоей идеи для инвестора! </div>
-            </div>
+        <section id="demo" class="dialog-section">
+   <h2>Как бот отвечает на идею</h2>
+      <div class="chat-box">
+        <!-- Сообщение студента: класс msg-user сдвинет его к правому краю -->
+        <div class="msg msg-user">
+          <p><strong>Студент:</strong> Умный термос для кумыса с подогревом по Bluetooth</p>
         </div>
-    </div>
+
+        <!-- Ответ бота: класс msg-bot оставит его слева и добавит фиолетовую рамку -->
+        <div class="msg msg-bot">
+          <p class="msg-author">Startup Shark Bot</p>
+          <p><strong>Оценка:</strong> 88/100 · <strong>Вердикт:</strong> Инвестирую!</p>
+          <p>Отличная ниша для Казахстана и зимних поездок! Главный риск: цена датчика температуры. Совет: начни с предзаказа в Instagram среди туристов.</p>
+        </div>
+      </div>
+    </section>
 </section>
-        <section id="start" class="start-section">
+        <section id="commands" class="start-section">
 
         </section>
     </main>

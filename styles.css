@@ -125,6 +125,10 @@ body {
     margin-top: 10px;
 }
 
+.header-buttons{
+    display: flex;
+    gap: 12px;
+}
 
 .btn {
     display: inline-block;
@@ -146,8 +150,6 @@ body {
     border-color: #6831C9;
     color: #FEC94E;
 }
-
-
 
 .btn-outline {
     display: inline-block;

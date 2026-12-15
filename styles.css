@@ -78,7 +78,7 @@ body {
 .badge {
     color: #FEC94E;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 30px;
     margin-bottom: 16px;
 }
 
@@ -179,6 +179,7 @@ body {
 .container h2 {
     margin: 10px auto;
     color: #1d0f36;
+    font-size: 30px;
 }
 
 .section {
@@ -187,7 +188,7 @@ body {
 
 .section h2 {
     margin-bottom: 24px;
-    font-size: 28px;
+    font-size: 30px;
     color: #1d0f36;
 }
 
@@ -215,7 +216,7 @@ body {
 .card h3 {
     color: #1d0f36;
     margin-bottom: 10px;
-    font-size: 20px;
+    font-size: 30px;
 }
 
 .chat-box {
@@ -244,26 +245,28 @@ body {
 }
 
 .msg-user {
-    margin-left: auto;
-    margin-right: 0;
+    margin: 14px 0 14px auto;
     align-self: flex-end;
-    border-left: 4px solid #6831C9
+    border-left: 4px solid #6831C9; 
+    color: #1d0f36;
 }
-
+.msg-user strong {
+    color: #6831C9;
+}
 .msg-bot {
     margin-left: 0;
     margin-right: auto;
+    margin: 14px;
     align-self: flex-start;
     border-left: 4px solid #6831C9;
 }
 .msg-author {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: bold;
     margin-bottom: 6px;
     color: #6831C9;
 }
 
-/* Список команд */
 .commands-list {
     list-style: none;
     background-color: rgb(202, 193, 193);
